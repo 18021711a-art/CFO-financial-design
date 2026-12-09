@@ -432,7 +432,7 @@
   busy=true;submit.disabled=true;submit.textContent='Отправляем…';form.setAttribute('aria-busy','true');message('Отправляем заявку. Пожалуйста, подождите.');
   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),20000),slow=setTimeout(()=>message('Сервер отвечает дольше обычного. Заявка отправляется, повторно нажимать кнопку не нужно.'),4000);
   try{
-   const endpoint=location.origin==='https://cfo.financial-design.workers.dev'?'/api/game-application':'https://cfo.financial-design.workers.dev/api/game-application';
+   const endpoint='/api/game-application';
    const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,applicationId}),signal:controller.signal});
    let result;try{result=JSON.parse(await response.text());}catch{throw Error('Ответ сервера пришёл не полностью. Повторите отправку: данные сохранены, повторная заявка не создастся.');}
    if(!response.ok||!result.accepted)throw Error(result.error||'Не удалось отправить заявку. Повторите отправку.');

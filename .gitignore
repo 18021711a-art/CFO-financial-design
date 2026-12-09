@@ -1,0 +1,6 @@
+.deploy-game.local.assets/
+node_modules/
+.wrangler/
+*.local.*
+.dev.vars*
+.env*
