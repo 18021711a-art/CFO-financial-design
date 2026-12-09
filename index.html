@@ -217,51 +217,7 @@
         </section>
 
         <!-- Игра: только заявка, без ссылки на игровую систему -->
-        <section id="financial-game" class="py-12 md:py-16 relative z-20 bg-white border-b border-slate-100" aria-labelledby="financial-game-title">
- <div class="max-w-6xl mx-auto px-4">
-  <div class="fd-game-panel">
-   <div class="fd-game-copy">
-    <p class="fd-game-eyebrow">Онлайн-игра с ведущим</p>
-    <h2 id="financial-game-title">Финансовый дизайн</h2>
-    <p class="fd-game-lead">Какие решения помогают вам создавать капитал, а какие мешают?</p>
-    <p>«Финансовый дизайн» - игра о деньгах, выборе и последствиях. Она позволяет попробовать разные финансовые стратегии без риска для личного бюджета и посмотреть на свои привычки со стороны.</p>
-    <p>Почему бывает трудно отказаться от покупки? Когда кредит помогает, а когда ограничивает возможности? Как найти баланс между удовольствием сегодня и финансовыми целями на будущее?</p>
-    <p>Игра помогает заметить, как вы принимаете решения: действуете импульсивно или всё просчитываете, избегаете риска или готовы пробовать новое. Здесь можно ошибаться, обсуждать свой выбор и искать другие подходы к управлению деньгами.</p>
-    <p>Финансовые понятия становятся понятнее через собственный опыт. А обсуждение с ведущим помогает связать игровые ситуации с повседневной жизнью и сформулировать выводы для себя.</p>
-    <p class="fd-game-format">3-7 игроков · 1,5-2 часа · онлайн с компьютера или телефона</p>
-    <p class="fd-game-invitation">Оставьте заявку на игру и узнайте больше о своих отношениях с деньгами.</p>
-    <button id="game-application" class="fd-game-cta gradient-bg" type="button">Оставить заявку на игру</button>
-   </div>
-   <figure class="fd-game-art"><img src="https://cfo.financial-design.workers.dev/financial-game-balance-v3.webp" alt="Весы с путешествием на одной чаше и домом с монетами на другой - баланс удовольствий и финансовых целей" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>Находите свой баланс между желаниями и финансовыми целями.</figcaption></figure>
-  </div>
- </div>
-</section>
-<dialog id="gameApplicationDialog" aria-labelledby="gameApplicationTitle">
- <div class="fd-application-head"><h3 id="gameApplicationTitle">Заявка на игру</h3><button id="gameApplicationClose" type="button" aria-label="Закрыть заявку">×</button></div>
- <p class="fd-application-intro">Оставьте контакты. Свяжемся с вами, чтобы согласовать дату и условия участия.</p>
- <form id="gameApplicationForm">
-  <label for="applicationName">Ваше имя</label><input id="applicationName" name="name" autocomplete="name" maxlength="80" required>
-  <p class="fd-application-contact-hint" id="applicationContactHint">Укажите хотя бы один контакт: телефон или email.</p>
-  <div class="fd-application-contacts"><div><label for="applicationPhone">Телефон с кодом страны</label><input id="applicationPhone" name="phone" type="tel" autocomplete="tel" maxlength="30" aria-describedby="applicationContactHint" placeholder="+7"></div><div><label for="applicationEmail">Email</label><input id="applicationEmail" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="applicationContactHint"></div></div>
-  <label for="applicationComment">Комментарий <span>(необязательно)</span></label><textarea id="applicationComment" name="comment" rows="3" maxlength="800" placeholder="Например, хочу сыграть с друзьями или коллегами"></textarea>
-  <div class="fd-application-trap" aria-hidden="true"><label for="applicationWebsite">Сайт</label><input id="applicationWebsite" name="website" autocomplete="off" tabindex="-1"></div>
-  <label class="fd-application-consent"><input id="applicationConsent" type="checkbox" name="consent"><span>Хочу получать приглашения на игры, письма и звонки. Необязательно.</span></label>
-  <p class="fd-application-disclosure">Контакты получит организатор игры, чтобы обсудить вашу заявку.</p>
-  <button class="fd-game-cta gradient-bg" id="gameApplicationSubmit" type="submit">Отправить заявку</button>
- </form>
- <p id="gameApplicationStatus" role="status" aria-live="polite"></p>
-</dialog>
-<style>
-#financial-game{scroll-margin-top:100px}.fd-game-panel{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:32px;align-items:center;border:1px solid #dde5f2;border-radius:28px;padding:36px;background:linear-gradient(135deg,#f4f7fc,#fff 55%,#fff4f0)}.fd-game-copy h2{font-size:clamp(28px,3vw,40px);font-weight:800;line-height:1.15;color:#203d58;margin:0 0 18px}.fd-game-eyebrow{font-size:13px!important;letter-spacing:.06em;font-weight:700;text-transform:uppercase;color:#416f9e!important;margin-bottom:12px!important}.fd-game-copy p{font-size:16px;line-height:1.65;color:#475569;margin:0 0 15px}.fd-game-copy .fd-game-lead{font-size:21px;font-weight:650;line-height:1.4;color:#203d58}.fd-game-copy .fd-game-format{font-size:13px;color:#64748b;margin-top:22px}.fd-game-copy .fd-game-invitation{font-weight:600;color:#203d58}.fd-game-cta{border:0;border-radius:12px;padding:14px 22px;color:#fff;font-weight:700;font-size:16px;min-height:48px;cursor:pointer}.fd-game-cta:disabled{opacity:.55;cursor:wait}.fd-game-cta:focus-visible,#gameApplicationClose:focus-visible{outline:3px solid #60a5fa;outline-offset:4px}.fd-game-art{margin:0;min-width:0}.fd-game-art img{width:100%;height:auto;display:block;border-radius:20px}.fd-game-art figcaption{font-size:14px;color:#64748b;text-align:center;line-height:1.5;margin:15px 12px 0}#gameApplicationDialog{width:min(580px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #dbe4ef;border-radius:22px;padding:26px;box-shadow:0 24px 90px #162b4855;color:#203d58;background:#fff}#gameApplicationDialog::backdrop{background:#12243c99;backdrop-filter:blur(3px)}.fd-application-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.fd-application-head h3{font-size:24px;font-weight:750;margin:0}#gameApplicationClose{background:#edf2f8;border:0;border-radius:50%;width:40px;height:40px;font-size:27px;line-height:1;flex-shrink:0;cursor:pointer}.fd-application-intro{color:#64748b;line-height:1.55;margin:12px 0 18px}#gameApplicationForm label:not(.fd-application-consent){display:block;font-size:14px;font-weight:600;margin:14px 0 6px}#gameApplicationForm label span{font-weight:400}#gameApplicationForm input:not([type=checkbox]),#gameApplicationForm textarea{display:block;width:100%;max-width:100%;font:inherit;font-size:16px;border:1px solid #cbd5e1;border-radius:9px;padding:11px 12px;background:#fff;color:#203d58}#gameApplicationForm input:focus,#gameApplicationForm textarea:focus{outline:2px solid #93c5fd;outline-offset:1px}.fd-application-contacts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fd-application-contact-hint{font-size:13px;color:#64748b;margin-top:15px}.fd-application-consent{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.45;margin:18px 0 12px}.fd-application-consent input{width:17px;height:17px;flex-shrink:0;margin-top:1px}.fd-application-disclosure{font-size:12px;color:#64748b;line-height:1.4;margin:0 0 18px}.fd-application-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}#gameApplicationStatus{margin-top:16px;line-height:1.5;font-size:15px;white-space:pre-line}#gameApplicationStatus[data-error=true]{color:#a22e37}#gameApplicationStatus[data-success=true]{background:#eef8f1;color:#245d3b;padding:16px;border-radius:12px}
-@media(max-width:800px){.fd-game-panel{grid-template-columns:1fr;padding:22px;gap:26px}.fd-game-art{grid-row:1}.fd-game-art img{max-width:540px;margin:auto}.fd-game-copy p{font-size:15px}.fd-game-copy .fd-game-lead{font-size:20px}.fd-game-cta{width:100%}.fd-game-art figcaption{font-size:12px}#gameApplicationDialog{padding:20px}.fd-application-contacts{grid-template-columns:1fr;gap:0}}
-</style>
-<script>
-(()=>{const dialog=document.getElementById('gameApplicationDialog'),form=document.getElementById('gameApplicationForm'),status=document.getElementById('gameApplicationStatus'),submit=document.getElementById('gameApplicationSubmit');let busy=false,applicationId=null,fingerprint=null,savedFocus=null;
- const message=(text,error=false)=>{status.textContent=text;status.dataset.error=String(error);status.dataset.success='false'};
- document.getElementById('game-application').addEventListener('click',()=>{savedFocus=document.activeElement;if(form.hidden){form.hidden=false;form.reset();applicationId=null;fingerprint=null}message('');dialog.showModal();document.getElementById('applicationName').focus()});document.getElementById('gameApplicationClose').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>savedFocus?.focus());
- form.addEventListener('submit',async event=>{event.preventDefault();if(busy)return;const name=form.elements.name.value.trim(),email=form.elements.email.value.trim(),phone=form.elements.phone.value.trim(),comment=form.elements.comment.value.trim(),consent=form.elements.consent.checked,website=form.elements.website.value;if(!email&&!phone){message('Укажите телефон или email.',true);form.elements.phone.focus();return}const fields={name,email,phone,comment,consent,website},current=JSON.stringify(fields);if(current!==fingerprint){applicationId=crypto.randomUUID();fingerprint=current}busy=true;submit.disabled=true;submit.textContent='Отправляем…';message('');const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),20000);try{const response=await fetch('/api/game-application',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,applicationId}),signal:controller.signal}),result=await response.json();if(!response.ok||!result.accepted)throw Error(result.error||'Не удалось отправить заявку');form.hidden=true;message('Заявка принята! Свяжемся с вами по указанным контактам, чтобы согласовать участие.');status.dataset.success='true'}catch(error){message(error.name==='AbortError'?'Ответ задерживается. Повторите отправку: данные сохранены, повторная заявка не создастся.':error.message,true)}finally{clearTimeout(timeout);busy=false;submit.disabled=false;submit.textContent='Отправить заявку'}});
-})();
-</script>
+
 
 
         <!-- Блок: Интерактивное КП (Калькулятор окупаемости) -->
@@ -415,6 +371,83 @@
             </div>
         </section>
         <!-- Блок 6: FAQ -->
+        <section id="financial-game" class="py-12 md:py-16 relative z-20 bg-white border-b border-slate-100" aria-labelledby="financial-game-title">
+ <div class="max-w-6xl mx-auto px-4">
+  <div class="fd-game-panel">
+   <div class="fd-game-copy">
+    <p class="fd-game-eyebrow">Онлайн-игра с ведущим</p>
+    <h2 id="financial-game-title">Финансовый дизайн</h2>
+    <p class="fd-game-lead">Какие решения помогают вам создавать капитал, а какие мешают?</p>
+    <p>«Финансовый дизайн» - игра о деньгах, выборе и последствиях. Она позволяет попробовать разные финансовые стратегии без риска для личного бюджета и посмотреть на свои привычки со стороны.</p>
+    <p>Почему бывает трудно отказаться от покупки? Когда кредит помогает, а когда ограничивает возможности? Как найти баланс между удовольствием сегодня и финансовыми целями на будущее?</p>
+    <p>Игра помогает заметить, как вы принимаете решения: действуете импульсивно или всё просчитываете, избегаете риска или готовы пробовать новое. Здесь можно ошибаться, обсуждать свой выбор и искать другие подходы к управлению деньгами.</p>
+    <p>Финансовые понятия становятся понятнее через собственный опыт. А обсуждение с ведущим помогает связать игровые ситуации с повседневной жизнью и сформулировать выводы для себя.</p>
+    <p class="fd-game-format">3-7 игроков · 1,5-2 часа · онлайн с компьютера или телефона</p>
+    <p class="fd-game-invitation">Оставьте заявку на игру и узнайте больше о своих отношениях с деньгами.</p>
+    <button id="game-application" class="fd-game-cta gradient-bg" type="button">Оставить заявку на игру</button>
+    <p id="gameApplicationReceipt" role="status" aria-live="polite" tabindex="-1" hidden></p>
+   </div>
+   <figure class="fd-game-art"><img src="https://cfo.financial-design.workers.dev/financial-game-balance-v3.webp" alt="Весы с путешествием на одной чаше и домом с монетами на другой - баланс удовольствий и финансовых целей" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>Находите свой баланс между желаниями и финансовыми целями.</figcaption></figure>
+  </div>
+ </div>
+</section>
+<dialog id="gameApplicationDialog" aria-labelledby="gameApplicationTitle">
+ <div class="fd-application-head"><h3 id="gameApplicationTitle">Заявка на игру</h3><button id="gameApplicationClose" type="button" aria-label="Закрыть заявку">×</button></div>
+ <p class="fd-application-intro">Оставьте контакты. Свяжемся с вами, чтобы согласовать дату и условия участия.</p>
+ <form id="gameApplicationForm">
+  <label for="applicationName">Ваше имя</label><input id="applicationName" name="name" autocomplete="name" maxlength="80" required>
+  <p class="fd-application-contact-hint" id="applicationContactHint">Укажите хотя бы один контакт: телефон или email.</p>
+  <div class="fd-application-contacts"><div><label for="applicationPhone">Телефон с кодом страны</label><input id="applicationPhone" name="phone" type="tel" autocomplete="tel" maxlength="30" aria-describedby="applicationContactHint" placeholder="Например, +44 7700 900123"></div><div><label for="applicationEmail">Email</label><input id="applicationEmail" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="applicationContactHint"></div></div>
+  <label for="applicationComment">Комментарий <span>(необязательно)</span></label><textarea id="applicationComment" name="comment" rows="3" maxlength="800" placeholder="Например, хочу сыграть с друзьями или коллегами"></textarea>
+  <div class="fd-application-trap" aria-hidden="true"><label for="applicationWebsite">Сайт</label><input id="applicationWebsite" name="website" autocomplete="off" tabindex="-1"></div>
+  <label class="fd-application-consent"><input id="applicationConsent" type="checkbox" name="consent"><span>Хочу получать приглашения на игры, письма и звонки. Необязательно.</span></label>
+  <p class="fd-application-disclosure">Контакты получит организатор игры, чтобы обсудить вашу заявку.</p>
+  <p id="gameApplicationStatus" role="status" aria-live="polite" tabindex="-1"></p>
+  <button class="fd-game-cta gradient-bg" id="gameApplicationSubmit" type="submit">Отправить заявку</button>
+ </form>
+</dialog>
+<style>
+#financial-game{scroll-margin-top:100px}.fd-game-panel{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:32px;align-items:center;border:1px solid #dde5f2;border-radius:28px;padding:36px;background:linear-gradient(135deg,#f4f7fc,#fff 55%,#fff4f0)}.fd-game-copy h2{font-size:clamp(28px,3vw,40px);font-weight:800;line-height:1.15;color:#203d58;margin:0 0 18px}.fd-game-eyebrow{font-size:13px!important;letter-spacing:.06em;font-weight:700;text-transform:uppercase;color:#416f9e!important;margin-bottom:12px!important}.fd-game-copy p{font-size:16px;line-height:1.65;color:#475569;margin:0 0 15px}.fd-game-copy .fd-game-lead{font-size:21px;font-weight:650;line-height:1.4;color:#203d58}.fd-game-copy .fd-game-format{font-size:13px;color:#64748b;margin-top:22px}.fd-game-copy .fd-game-invitation{font-weight:600;color:#203d58}.fd-game-cta{border:0;border-radius:12px;padding:14px 22px;color:#fff;font-weight:700;font-size:16px;min-height:48px;cursor:pointer}.fd-game-cta:disabled{opacity:.55;cursor:wait}.fd-game-cta:focus-visible,#gameApplicationClose:focus-visible{outline:3px solid #60a5fa;outline-offset:4px}.fd-game-art{margin:0;min-width:0}.fd-game-art img{width:100%;height:auto;display:block;border-radius:20px}.fd-game-art figcaption{font-size:14px;color:#64748b;text-align:center;line-height:1.5;margin:15px 12px 0}#gameApplicationDialog{width:min(580px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #dbe4ef;border-radius:22px;padding:26px;box-shadow:0 24px 90px #162b4855;color:#203d58;background:#fff}#gameApplicationDialog::backdrop{background:#12243c99;backdrop-filter:blur(3px)}.fd-application-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.fd-application-head h3{font-size:24px;font-weight:750;margin:0}#gameApplicationClose{background:#edf2f8;border:0;border-radius:50%;width:40px;height:40px;font-size:27px;line-height:1;flex-shrink:0;cursor:pointer}.fd-application-intro{color:#64748b;line-height:1.55;margin:12px 0 18px}#gameApplicationForm label:not(.fd-application-consent){display:block;font-size:14px;font-weight:600;margin:14px 0 6px}#gameApplicationForm label span{font-weight:400}#gameApplicationForm input:not([type=checkbox]),#gameApplicationForm textarea{display:block;width:100%;max-width:100%;font:inherit;font-size:16px;border:1px solid #cbd5e1;border-radius:9px;padding:11px 12px;background:#fff;color:#203d58}#gameApplicationForm input:focus,#gameApplicationForm textarea:focus{outline:2px solid #93c5fd;outline-offset:1px}.fd-application-contacts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fd-application-contact-hint{font-size:13px;color:#64748b;margin-top:15px}.fd-application-consent{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.45;margin:18px 0 12px}.fd-application-consent input{width:17px;height:17px;flex-shrink:0;margin-top:1px}.fd-application-disclosure{font-size:12px;color:#64748b;line-height:1.4;margin:0 0 18px}.fd-application-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}#gameApplicationReceipt:not([hidden]){background:#eef8f1;color:#245d3b;padding:16px;border-radius:12px;margin-top:16px;font-size:15px;line-height:1.5}#gameApplicationStatus:empty{display:none}#gameApplicationStatus{margin-top:16px;line-height:1.5;font-size:15px;white-space:pre-line}#gameApplicationStatus[data-error=true]{color:#a22e37}#gameApplicationStatus[data-success=true]{background:#eef8f1;color:#245d3b;padding:16px;border-radius:12px}
+@media(max-width:800px){.fd-game-panel{grid-template-columns:1fr;padding:22px;gap:26px}.fd-game-art{grid-row:1}.fd-game-art img{max-width:540px;margin:auto}.fd-game-copy p{font-size:15px}.fd-game-copy .fd-game-lead{font-size:20px}.fd-game-cta{width:100%}.fd-game-art figcaption{font-size:12px}#gameApplicationDialog{padding:20px}.fd-application-contacts{grid-template-columns:1fr;gap:0}}
+</style>
+<script>
+(()=>{
+ const dialog=document.getElementById('gameApplicationDialog'),form=document.getElementById('gameApplicationForm'),status=document.getElementById('gameApplicationStatus'),submit=document.getElementById('gameApplicationSubmit'),receipt=document.getElementById('gameApplicationReceipt');
+ let busy=false,applicationId=null,fingerprint=null,savedFocus=null;
+ const message=(text,error=false)=>{status.textContent=text;status.dataset.error=String(error);status.dataset.success='false';if(text&&dialog.open)status.scrollIntoView({block:'nearest'});};
+ document.getElementById('game-application').addEventListener('click',()=>{
+  savedFocus=document.activeElement;
+  if(form.hidden){form.hidden=false;form.reset();applicationId=null;fingerprint=null;}
+  message('');dialog.showModal();document.getElementById('applicationName').focus();
+ });
+ document.getElementById('gameApplicationClose').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('close',()=>savedFocus?.focus());
+ form.addEventListener('submit',async event=>{
+  event.preventDefault();if(busy)return;
+  const name=form.elements.name.value.trim(),email=form.elements.email.value.trim(),phone=form.elements.phone.value.trim(),comment=form.elements.comment.value.trim(),consent=form.elements.consent.checked,website=form.elements.website.value;
+  if(!email&&!phone){message('Укажите телефон или email.',true);form.elements.phone.focus();return;}
+  if(phone&&!/^\+?\d{10,15}$/.test(phone.replace(/[\s()\-]/g,''))){message('Проверьте телефон: укажите код страны и от 10 до 15 цифр.',true);form.elements.phone.focus();return;}
+  const fields={name,email,phone,comment,consent,website},current=JSON.stringify(fields);
+  if(current!==fingerprint){applicationId=crypto.randomUUID();fingerprint=current;}
+  busy=true;submit.disabled=true;submit.textContent='Отправляем…';form.setAttribute('aria-busy','true');message('Отправляем заявку. Пожалуйста, подождите.');
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),20000),slow=setTimeout(()=>message('Сервер отвечает дольше обычного. Заявка отправляется, повторно нажимать кнопку не нужно.'),4000);
+  try{
+   const endpoint=location.origin==='https://cfo.financial-design.workers.dev'?'/api/game-application':'https://cfo.financial-design.workers.dev/api/game-application';
+   const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...fields,applicationId}),signal:controller.signal});
+   let result;try{result=JSON.parse(await response.text());}catch{throw Error('Ответ сервера пришёл не полностью. Повторите отправку: данные сохранены, повторная заявка не создастся.');}
+   if(!response.ok||!result.accepted)throw Error(result.error||'Не удалось отправить заявку. Повторите отправку.');
+   form.hidden=true;receipt.textContent='Заявка принята! Свяжемся с вами по указанным контактам, чтобы согласовать участие.';receipt.hidden=false;
+   if(dialog.open)dialog.close();receipt.focus({preventScroll:true});receipt.scrollIntoView({block:'nearest'});
+  }catch(error){
+   message(error.name==='AbortError'?'Ответ задерживается. Повторите отправку: данные сохранены, повторная заявка не создастся.':error.name==='TypeError'?'Нет связи с сервером. Повторите отправку: введённые данные сохранены.':error.message,true);
+   if(dialog.open)status.focus({preventScroll:true});
+  }finally{
+   clearTimeout(timeout);clearTimeout(slow);busy=false;submit.disabled=false;submit.textContent='Отправить заявку';form.removeAttribute('aria-busy');
+  }
+ });
+})();
+</script>
+
         <section id="faq" class="py-12 md:py-16 relative z-20 bg-slate-50">
             <div class="max-w-4xl mx-auto px-4">
                 <div class="text-center mb-8"><div class="inline-block px-4 py-1.5 rounded-full bg-gradient-to-r from-blue-600 to-pink-500 text-white font-bold text-sm mb-3 shadow-sm">FAQ</div><h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-3">Частые вопросы</h2><p class="text-lg text-slate-600">Коротко о формате работы и результате.</p></div>
