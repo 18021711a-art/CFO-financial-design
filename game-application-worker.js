@@ -1,5 +1,5 @@
 import crypto from 'node:crypto';
-const origins=new Set(['https://fd-cfo.ru','https://www.fd-cfo.ru','https://cfo.financial-design.workers.dev']);
+const origins=new Set(['https://fd-cfo.ru','https://www.fd-cfo.ru','https://cfo.financial-design.workers.dev','https://18021711a-art.github.io']);
 export default {async fetch(request,env){
  const url=new URL(request.url);
  if(['fd-cfo.ru','www.fd-cfo.ru'].includes(url.hostname)&&['/','/index.html'].includes(url.pathname)&&['GET','HEAD'].includes(request.method)){
