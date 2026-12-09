@@ -33,6 +33,16 @@
         .modal-content { transform: scale(0.95) translateY(20px); transition: all 0.3s ease; }
         .modal-overlay.active .modal-content { transform: scale(1) translateY(0); }
         .blur-preview { filter: blur(6px); user-select: none; pointer-events: none; }
+        html { overflow-x: clip; }
+        .fd-mobile-navigation { display: none; }
+        .fd-mobile-navigation summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 10px 12px; min-height: 44px; border: 1px solid #dbe4ef; border-radius: 12px; color: #1e40af; font-weight: 650; background: #fff; }
+        .fd-mobile-navigation summary::-webkit-details-marker { display: none; }
+        .fd-mobile-navigation summary:focus-visible, .fd-mobile-links a:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
+        .fd-mobile-links { position: absolute; top: calc(100% + 1px); right: 16px; width: min(320px, calc(100vw - 32px)); max-height: calc(100dvh - 100px); overflow-y: auto; background: #fff; border: 1px solid #dbe4ef; border-radius: 16px; padding: 10px; box-shadow: 0 16px 40px #203d5829; }
+        .fd-mobile-links a { display: block; padding: 11px 14px; min-height: 44px; border-radius: 8px; font-size: 16px; color: #334155; }
+        .fd-mobile-links a:hover { background: #eff6ff; color: #1d4ed8; }
+        @media (max-width: 1279px) { .fd-mobile-navigation { display: block; } }
+        @media (max-width: 639px) { .fd-site-name { font-size: clamp(14px, 4vw, 20px); line-height: 1.2; } nav > div { gap: 12px; } nav > div > div:first-child { gap: 9px; min-width: 0; } }
     </style>
 </head>
 <body class="antialiased min-h-screen relative flex flex-col">
@@ -43,11 +53,11 @@
     <div class="bg-blob w-96 h-96 bg-purple-300 bottom-0 left-1/4"></div>
 
     <!-- Шапка (Липкая) -->
-    <nav class="w-full z-40 py-4 relative sticky top-0 bg-white/80 backdrop-blur-md border-b border-slate-200/50">
+    <nav aria-label="Основная навигация" class="w-full z-40 py-4 relative sticky top-0 bg-white/80 backdrop-blur-md border-b border-slate-200/50">
         <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
             <div class="flex items-center gap-3">
                 <img src="./logo-new.png" alt="Логотип Финансового дизайна" class="w-10 h-10 rounded-xl object-cover shadow-md">
-                <span class="font-bold text-xl text-slate-800 hidden sm:block">Финансовый дизайн</span>
+                <span class="fd-site-name font-bold text-xl text-slate-800">Финансовый дизайн</span>
             </div>
             
             <!-- Ссылки меню -->
@@ -62,18 +72,39 @@
             </div>
 
             <div class="flex items-center gap-3 sm:gap-4">
-                <a href="#financial-game" class="xl:hidden text-sm font-semibold text-blue-700">Игра</a>
+                <details id="mobileNavigation" class="fd-mobile-navigation">
+                    <summary>Меню <span aria-hidden="true">☰</span></summary>
+                    <div class="fd-mobile-links">
+                        <a href="#expert">Об авторе</a>
+                        <a href="#tools">Инструменты</a>
+                        <a href="#financial-game">Игра</a>
+                        <a href="#calculator">Калькулятор ROI</a>
+                        <a href="#cases">Кейсы</a>
+                        <a href="#services">Услуги</a>
+                        <a href="#faq">Частые вопросы</a>
+                        <a href="tel:+79068675807">+7-906-86-75-807</a>
+                        <a href="https://t.me/lyubov1711" target="_blank" rel="noopener">Аудит бизнеса</a>
+                    </div>
+                </details>
                 <!-- Кликабельный номер телефона -->
-                <a href="tel:+79068675807" class="text-xs sm:text-sm font-semibold text-slate-700 hover:text-blue-600 transition-colors flex items-center gap-2 whitespace-nowrap">
+                <a href="tel:+79068675807" aria-label="Позвонить по номеру +7-906-86-75-807" class="hidden sm:flex text-xs sm:text-sm font-semibold text-slate-700 hover:text-blue-600 transition-colors items-center gap-2 whitespace-nowrap">
                     <svg class="w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
                     <span class="hidden sm:inline">+7-906-86-75-807</span>
                 </a>
-                <a href="https://t.me/lyubov1711" target="_blank" class="px-4 py-2 sm:px-5 sm:py-2.5 rounded-full gradient-bg text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 whitespace-nowrap">
+                <a href="https://t.me/lyubov1711" target="_blank" class="hidden sm:inline-flex px-4 py-2 sm:px-5 sm:py-2.5 rounded-full gradient-bg text-white font-semibold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 whitespace-nowrap">
                     Аудит бизнеса
                 </a>
             </div>
         </div>
     </nav>
+    <script>
+    (() => {
+        const menu = document.getElementById('mobileNavigation');
+        menu.addEventListener('click', event => { if (event.target.closest('a')) menu.open = false; });
+        document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
+        document.addEventListener('keydown', event => { if (event.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
+    })();
+    </script>
 
     <main class="flex-grow relative z-10 w-full overflow-hidden">
         
